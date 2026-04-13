@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZENITH | High Fashion Edge</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Playfair Display for ultra-premium fashion typography. Forced to italic via CSS. -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,600;1,800;1,900&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="nav-editorial">
+        <div class="nav-brand">ZENITH</div>
+        <div class="nav-links">
+            <a href="#">Editorial</a>
+            <a href="#">Lookbook</a>
+            <a href="#">The Archive</a>
+            <a href="#" class="nav-btn">Shop SS26</a>
+        </div>
+    </nav>
+
+    <!-- Split Cover layout with 45 degree intersection -->
+    <header class="fashion-cover">
+        
+        <!-- Left Side: Typography -->
+        <div class="cover-text-side">
+            <div class="editorial-meta">
+                <span class="meta-tag">Spring / Summer</span>
+                <span class="meta-tag">Collection</span>
+            </div>
+            
+            <h1 class="stark-title">The Shift<br>Forward.</h1>
+            
+            <p class="editorial-body">
+                Redefining the modern silhouette through avant-garde tailoring.<br> 
+                Where bold architectural cuts meet effortless elegance.<br>
+                Discover the new essence of contemporary luxury.
+            </p>
+            
+            <a href="#collection" class="btn-editorial">
+                <span class="btn-text">Explore Collection</span>
+                <span class="btn-icon">→</span>
+            </a>
+        </div>
+
+        <!-- Right Side: Model / Image clipped at 45 deg -->
+        <div class="cover-image-side">
+            <div class="image-mask">
+                <img src="model.png" alt="Zenith Fashion Model" class="parallax-img" id="hero-img">
+            </div>
+            <!-- Floating fashion badge -->
+            <div class="fashion-badge">
+                <span>Maison</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="collection-section" id="collection">
+        <div class="collection-header">
+            <h2>The Archive.</h2>
+            <p>Timeless pieces curated for the modern visionary.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item item-large">
+                <div class="angled-frame">
+                    <img src="fabric.png" alt="Blue Silk Angular Structure">
+                </div>
+                <div class="gallery-caption">
+                    <h3>Azure Silk Fold</h3>
+                    <p>Woven architecture.</p>
+                </div>
+            </div>
+            <div class="gallery-item item-text">
+                <blockquote>
+                    "True luxury lies in the spaces between. It is the quiet confidence of a perfect line."
+                </blockquote>
+                <p class="author">- Zenith Maison</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Diagonal Text Marquee (45 Degree Cut out) -->
+    <section class="diagonal-marquee">
+        <div class="marquee-content">
+            CERTAINTY IN EVERY ANGLE &nbsp; // &nbsp; FORWARD MOMENTUM &nbsp; // &nbsp; CERTAINTY IN EVERY ANGLE &nbsp; // &nbsp; FORWARD MOMENTUM &nbsp; // &nbsp; CERTAINTY IN EVERY ANGLE &nbsp; // &nbsp; FORWARD MOMENTUM &nbsp; // &nbsp;
+        </div>
+    </section>
+
+    <!-- Lookbook Section (45 Degree Grid) -->
+    <section class="lookbook-section" id="lookbook">
+        <div class="lookbook-header">
+            <h2>The Structure</h2>
+            <p class="editorial-body">Precision tailored to forty-five degrees.</p>
+        </div>
+        
+        <div class="diamond-grid">
+            <!-- Diamond 1 -->
+            <div class="diamond-card">
+                <div class="diamond-img">
+                    <img src="model.png" alt="Editorial Model">
+                </div>
+                <div class="diamond-overlay">
+                    <h3>Look 01</h3>
+                </div>
+            </div>
+            <!-- Diamond 2 (Offset structurally) -->
+            <div class="diamond-card" style="margin-top: 160px; border-color: var(--fashion-blue-accent);">
+                <div class="diamond-img">
+                    <img src="fabric.png" alt="Azure Fabric">
+                </div>
+                <div class="diamond-overlay">
+                    <h3>Texture</h3>
+                </div>
+            </div>
+            <!-- Diamond 3 -->
+            <div class="diamond-card">
+                <div class="diamond-img" style="background: var(--fashion-blue-dark);">
+                    <!-- Solid color block for variety -->
+                </div>
+                <div class="diamond-overlay" style="opacity: 1; background: transparent;">
+                    <h3 style="color: var(--fashion-blue-accent);">Minimal<br>Purity</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="editorial-footer">
+        <div class="footer-top">
+            <h2 class="footer-logo">ZENITH</h2>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 ZENITH ATELIER.</span>
+            <span>PARIS | MILAN | TOKYO</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

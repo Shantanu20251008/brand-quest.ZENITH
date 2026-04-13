@@ -1,0 +1,453 @@
+:root {
+    --fashion-white: #ffffff;
+    --fashion-off-white: #fdfdfd;
+    --fashion-blue-dark: #000b22;
+    --fashion-blue-accent: #0033cc;
+    --fashion-grey: #667799;
+
+    --font-editorial: 'Playfair Display', serif;
+    --font-utility: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Core constraint: Italic Text everywhere */
+    font-style: italic; 
+    background-color: var(--fashion-white);
+    color: var(--fashion-blue-dark);
+    font-family: var(--font-editorial);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Typography Overrides */
+h1, h2, h3, blockquote {
+    font-weight: 800;
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+    color: var(--fashion-blue-dark);
+    transform: skewX(-15deg);
+    display: inline-block; /* Required for transform */
+}
+
+.editorial-body, p {
+    font-family: var(--font-utility);
+    font-size: 0.9rem;
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.8;
+    color: var(--fashion-grey);
+    transform: skewX(-8deg);
+    display: inline-block;
+}
+
+/* Nav */
+.nav-editorial {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2.5rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.nav-brand {
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    transform: skewX(-12deg);
+}
+
+.nav-links {
+    display: flex;
+    gap: 3rem;
+    font-family: var(--font-utility);
+    font-size: 0.75rem;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--fashion-blue-dark);
+    position: relative;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0%;
+    height: 1px;
+    background: var(--fashion-blue-accent);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after { width: 100%; }
+
+.nav-btn {
+    border: 1px solid var(--fashion-blue-dark);
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background: var(--fashion-blue-dark);
+    color: var(--fashion-white);
+}
+
+/* Header / Cover */
+.fashion-cover {
+    min-height: 100vh;
+    display: flex;
+    position: relative;
+    padding-top: 100px;
+}
+
+.cover-text-side {
+    width: 50%;
+    padding: 0 4rem 4rem 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+}
+
+.editorial-meta {
+    font-family: var(--font-utility);
+    font-size: 0.7rem;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 2rem;
+    color: var(--fashion-blue-accent);
+}
+
+.stark-title {
+    font-size: 6vw;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    margin-bottom: 3rem;
+    /* Softening the skew specifically for the giant title so it stays perfectly legible and clean */
+    transform: skewX(-5deg);
+    color: var(--fashion-blue-dark);
+}
+
+.cover-text-side .editorial-body {
+    max-width: 400px;
+    margin-bottom: 4rem;
+}
+
+.btn-editorial {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    text-decoration: none;
+    font-family: var(--font-utility);
+    font-size: 0.8rem;
+    font-style: italic;
+    color: var(--fashion-white);
+    /* Premium Color: Rich sapphire gradient */
+    background: linear-gradient(135deg, var(--fashion-blue-dark), var(--fashion-blue-accent));
+    padding: 1.2rem 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    align-self: flex-start;
+    position: relative;
+    /* Rounded edges */
+    border-radius: 50px;
+    box-shadow: 0 15px 35px rgba(0, 11, 34, 0.2);
+    /* Smooth transition for the requested tilt */
+    transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.btn-editorial .btn-icon {
+    font-size: 1.2rem;
+    display: inline-block;
+    transition: transform 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+/* Premium Hover Effect */
+.btn-editorial:hover {
+    /* Lift slightly and expand the shadow for a luxury glass reflection feel */
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 11, 34, 0.4), 0 0 20px rgba(0, 51, 204, 0.2);
+    background: linear-gradient(135deg, var(--fashion-blue-accent), var(--fashion-blue-dark));
+}
+
+.btn-editorial:hover .btn-text {
+    opacity: 0.9;
+}
+
+/* Slide the arrow dynamically to the right */
+.btn-editorial:hover .btn-icon {
+    transform: translateX(8px);
+}
+
+.cover-image-side {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 60%;
+    height: 100vh;
+    z-index: 1;
+}
+
+/* The Twist: The 45 Degree Angle Constraint executed beautifully */
+.image-mask {
+    width: 100%;
+    height: 100%;
+    clip-path: polygon(25% 0, 100% 0, 100% 100%, 0 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Fashion floating badge */
+.fashion-badge {
+    position: absolute;
+    bottom: 5%;
+    left: 10%;
+    background: var(--fashion-white);
+    padding: 1rem;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-utility);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--fashion-blue-accent);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transform: rotate(15deg);
+}
+
+/* Collection Section */
+.collection-section {
+    padding: 10rem 4rem;
+    background: var(--fashion-off-white);
+}
+
+.collection-header {
+    margin-bottom: 5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(0, 11, 34, 0.1);
+}
+
+.collection-header h2 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.collection-header p {
+    font-family: var(--font-utility);
+    font-size: 1rem;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8rem;
+    align-items: center;
+}
+
+/* 45 Deg Mask on images */
+.angled-frame {
+    height: 600px;
+    width: 100%;
+    clip-path: polygon(0 0, 100% 5%, 95% 100%, 5% 95%);
+    transition: all 0.5s ease;
+    overflow: hidden;
+}
+
+.gallery-item:hover .angled-frame {
+    clip-path: polygon(0 5%, 95% 0, 100% 95%, 5% 100%);
+}
+
+.gallery-caption {
+    margin-top: 2rem;
+}
+
+.gallery-caption h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+blockquote {
+    font-size: 3rem;
+    color: var(--fashion-blue-accent);
+    margin-bottom: 2rem;
+    line-height: 1.2;
+}
+
+.author {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Diagonal Marquee */
+.diagonal-marquee {
+    position: relative;
+    height: 300px;
+    background: var(--fashion-blue-accent);
+    color: var(--fashion-white);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    margin: 10rem 0;
+    /* The Twist: Massive 45deg cut on the section itself */
+    clip-path: polygon(0 20%, 100% 0%, 100% 80%, 0 100%);
+}
+
+.marquee-content {
+    white-space: nowrap;
+    font-size: 8rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    animation: scrollText 20s linear infinite;
+    transform: skewX(-15deg);
+}
+
+@keyframes scrollText {
+    0% { transform: translateX(0) skewX(-15deg); }
+    100% { transform: translateX(-50%) skewX(-15deg); }
+}
+
+/* Lookbook Grid (45 Degree Diamonds) */
+.lookbook-section {
+    padding: 5rem 4rem 15rem 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--fashion-white);
+}
+
+.lookbook-header {
+    text-align: center;
+    margin-bottom: 8rem;
+}
+
+.lookbook-header h2 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.diamond-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.diamond-card {
+    width: 300px;
+    height: 300px;
+    background: var(--fashion-off-white);
+    /* The Twist: 45 Degree Angle Condition literally making the cards diamonds */
+    transform: rotate(45deg);
+    overflow: hidden;
+    position: relative;
+    border: 2px solid var(--fashion-blue-dark);
+    transition: transform 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.diamond-card:hover {
+    transform: rotate(45deg) scale(1.05);
+    border-color: var(--fashion-blue-accent);
+}
+
+.diamond-img {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    /* Counter-rotate the image so it stands straight inside the diamond */
+    transform: rotate(-45deg);
+}
+
+.diamond-overlay {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    transform: rotate(-45deg);
+    background: rgba(0, 11, 34, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.diamond-card:hover .diamond-overlay {
+    opacity: 1;
+}
+
+.diamond-overlay h3 {
+    color: var(--fashion-white);
+    font-size: 2rem;
+    text-align: center;
+    transform: skewX(-15deg);
+}
+
+/* Footer */
+.editorial-footer {
+    background: var(--fashion-blue-dark);
+    color: var(--fashion-white);
+    padding: 6rem 4rem 2rem 4rem;
+}
+
+.footer-top {
+    margin-bottom: 4rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.footer-logo {
+    font-size: 5vw;
+    color: var(--fashion-white);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-utility);
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--fashion-grey);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .fashion-cover { flex-direction: column-reverse; }
+    .cover-image-side { position: relative; width: 100%; height: 60vh; clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%); }
+    .image-mask { clip-path: none; }
+    .cover-text-side { width: 100%; padding: 4rem 2rem; }
+    .stark-title { font-size: 4rem; }
+    .gallery-grid { grid-template-columns: 1fr; gap: 4rem; }
+}
