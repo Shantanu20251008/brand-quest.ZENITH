@@ -123,8 +123,8 @@ h1, h2, h3, blockquote {
 }
 
 .cover-text-side {
-    width: 50%;
-    padding: 0 4rem 4rem 4rem;
+    width: 40%;
+    padding: 0 3rem 4rem 4rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -316,7 +316,7 @@ blockquote {
     display: flex;
     align-items: center;
     overflow: hidden;
-    margin: 10rem 0;
+    margin: 5rem 0;
     /* The Twist: Massive 45deg cut on the section itself */
     clip-path: polygon(0 20%, 100% 0%, 100% 80%, 0 100%);
 }
@@ -414,6 +414,116 @@ blockquote {
     transform: skewX(-15deg);
 }
 
+/* Craftsmanship Section (Above Marquee) */
+.craftsmanship-section {
+    display: flex;
+    padding: 10rem 4rem;
+    background: var(--fashion-white);
+    align-items: center;
+    gap: 6rem;
+}
+
+.craft-content {
+    width: 45%;
+}
+
+.section-title {
+    font-size: 5rem;
+    margin-bottom: 2rem;
+}
+
+.craft-content .editorial-body {
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+    max-width: 400px;
+}
+
+.btn-text-link {
+    font-family: var(--font-utility);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--fashion-blue-accent);
+    text-decoration: none;
+    display: inline-block;
+    transform: skewX(-8deg);
+    border-bottom: 2px solid var(--fashion-blue-accent);
+    padding-bottom: 5px;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+.btn-text-link:hover {
+    color: var(--fashion-blue-dark);
+    border-color: var(--fashion-blue-dark);
+}
+
+.craft-image-container {
+    width: 55%;
+}
+
+.split-image-mask {
+    width: 100%;
+    height: 600px;
+    clip-path: polygon(15% 0, 100% 0, 85% 100%, 0 100%);
+    background: var(--fashion-off-white);
+    transition: clip-path 0.5s ease;
+}
+
+.craft-image-container:hover .split-image-mask {
+    clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%);
+}
+
+/* Accessories Section (Below Marquee) */
+.accessories-section {
+    padding: 10rem 4rem;
+    background: var(--fashion-off-white);
+}
+
+.accessories-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 4rem;
+}
+
+.acc-image {
+    display: flex;
+    justify-content: center;
+}
+
+.diamond-mask-large {
+    width: 400px;
+    height: 400px;
+    transform: rotate(45deg);
+    overflow: hidden;
+    position: relative;
+    border: 2px solid var(--fashion-blue-accent);
+    transition: transform 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.diamond-mask-large img {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    transform: rotate(-45deg);
+}
+
+.diamond-mask-large:hover {
+    transform: rotate(45deg) scale(1.05);
+}
+
+.acc-text {
+    padding-left: 2rem;
+}
+
+.acc-text h2 {
+    font-size: 4.5rem;
+    margin-bottom: 2rem;
+}
+
 /* Footer */
 .editorial-footer {
     background: var(--fashion-blue-dark);
@@ -422,24 +532,133 @@ blockquote {
 }
 
 .footer-top {
+    display: flex;
+    justify-content: space-between;
     margin-bottom: 4rem;
-    padding-bottom: 2rem;
+    padding-bottom: 4rem;
     border-bottom: 1px solid rgba(255,255,255,0.2);
+    gap: 4rem;
+}
+
+.footer-brand-section {
+    width: 30%;
 }
 
 .footer-logo {
-    font-size: 5vw;
+    font-size: 3vw;
     color: var(--fashion-white);
+}
+
+.footer-desc {
+    color: rgba(255,255,255,0.7);
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+}
+
+.footer-links-grid {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer-column h4, .footer-newsletter h4 {
+    font-size: 1.2rem;
+    color: var(--fashion-white);
+    margin-bottom: 1rem;
+    font-weight: 600;
+    font-style: italic;
+    transform: skewX(-10deg);
+}
+
+.footer-column a {
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-family: var(--font-utility);
+    font-size: 0.8rem;
+    font-style: italic;
+    transition: color 0.3s;
+}
+
+.footer-column a:hover {
+    color: var(--fashion-white);
+}
+
+.footer-newsletter {
+    width: 35%;
+}
+
+.footer-newsletter p {
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 1.5rem;
+    font-size: 0.8rem;
+    font-family: var(--font-utility);
+}
+
+.newsletter-form {
+    display: flex;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    padding-bottom: 0.5rem;
+}
+
+.newsletter-form input {
+    background: transparent;
+    border: none;
+    color: var(--fashion-white);
+    font-family: var(--font-utility);
+    font-size: 0.8rem;
+    flex-grow: 1;
+    outline: none;
+    font-style: italic;
+}
+
+.newsletter-form input::placeholder {
+    color: rgba(255,255,255,0.4);
+}
+
+.newsletter-form button {
+    background: transparent;
+    border: none;
+    color: var(--fashion-white);
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.newsletter-form button:hover {
+    transform: translateX(5px);
 }
 
 .footer-bottom {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     font-family: var(--font-utility);
-    font-size: 0.6rem;
+    font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 0.2em;
     color: var(--fashion-grey);
+}
+
+.footer-social {
+    display: flex;
+    gap: 2rem;
+}
+
+.footer-social a {
+    color: var(--fashion-white);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: var(--fashion-blue-accent);
 }
 
 /* Responsive */
@@ -450,4 +669,15 @@ blockquote {
     .cover-text-side { width: 100%; padding: 4rem 2rem; }
     .stark-title { font-size: 4rem; }
     .gallery-grid { grid-template-columns: 1fr; gap: 4rem; }
+    .craftsmanship-section { flex-direction: column; gap: 3rem; padding: 5rem 2rem; }
+    .craft-content, .craft-image-container { width: 100%; }
+    .split-image-mask { clip-path: polygon(0 0, 100% 5%, 95% 100%, 5% 95%); }
+    .accessories-section { padding: 5rem 2rem; }
+    .accessories-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .diamond-mask-large { width: 300px; height: 300px; margin: 0 auto; }
+    .footer-top { flex-direction: column; gap: 3rem; }
+    .footer-brand-section, .footer-links-grid, .footer-newsletter { width: 100%; }
+    .footer-links-grid { flex-wrap: wrap; }
+    .footer-column { width: 45%; }
+    .footer-bottom { flex-direction: column; gap: 2rem; text-align: center; }
 }
