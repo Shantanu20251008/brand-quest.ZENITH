@@ -4,8 +4,8 @@
 I had took part in BrandQuest which was an event conducted by the Arcanum Club of House Of Geeks,IIIT Ranchi as a part of our annual techno-cultural fest "Celestio - 3.0".
 In round 1 we had to do QR hunt challenge and building a frontend for a brand titled "Zenith" with some constraints was the round 2 of this event.
 
-// Result --->
-I got 3rd prize in this event...
+**Result --->
+I got 3rd prize in this event...**
 
 ## Constraints
 
