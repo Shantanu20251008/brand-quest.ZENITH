@@ -1,9 +1,13 @@
 # ZENITH | High Fashion Editorial Web Layout
-**BrandQuest Round 2: Brand Identity Design**
+## BrandQuest Round 2: Brand Identity Design
 
-ZENITH is a fully responsive, ultra-premium digital lookbook / boutique front-end constructed purely from absolute constraints. It takes rigid rules and translates them into an immersive, high-end editorial website reminiscent of luxury fashion maisons.
+I had took part in BrandQuest which was an event conducted by the Arcanum Club of House Of Geeks,IIIT Ranchi as a part of our annual techno-cultural fest "Celestio - 3.0".
+In round 1 we had to do QR hunt challenge and building a frontend for a brand titled "Zenith" with some constraints was the round 2 of this event.
 
-## 📐 The Constraints
+// Result --->
+I got 3rd prize in this event...
+
+## Constraints
 
 This interface was designed exactly against a rigorous set of foundational index card rules:
 1. **Minimal & Clean:** Massive negative space, razor-sharp editorial layouts, and a deliberate absence of noise.
@@ -11,15 +15,8 @@ This interface was designed exactly against a rigorous set of foundational index
 3. **Color Palette: Blue & White:** Executed via pure diamond whites (`#ffffff`), glowing deep sapphires (`#0033cc`), and jet-black navys (`#000b22`).
 4. **Font Style: Italic (Slanted) Text Globally:** Utilizes *Playfair Display* and *Inter*, forced beautifully into deep custom italics and skews using CSS, mirroring luxury italic sensibilities while maintaining the "forward slant" momentum.
 
-## ✨ Features
+##  Features
 - **Zero-Dependency Vanilla Stack:** Uses nothing but highly optimized HTML, raw CSS, and fundamental JavaScript.
 - **Micro-Animations:** Employs premium scroll-parallax on photography, smooth scroll-fade reveals, and bespoke premium interactive UI hovers on buttons.
 - **Editorial Grid Layouts:** Includes asymmetrical gallery grids and rotated elements that test the limits of pure CSS styling.
 
-## 🚀 How to Run
-It's just pure frontend magic. No Node.js, no build tools, no servers.
-1. Simply double click `index.html` to open it in your web browser of choice.
-2. Enjoy the view.
-
----
-*© 2026 ZENITH Atelier by BrandQuest.*
